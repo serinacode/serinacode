@@ -72,6 +72,8 @@ A scenario-based quantitative study using a structured questionnaire, conducted 
 
 **Tools.** Python (pandas, SciPy, statsmodels, factor_analyzer)
 
+The full manuscript is not publicly available, as this is an unpublished collaborative research project.
+
 ### Faculty-Led Research Experience
 
 - Reviewed and classified a total of 6,175 research records in structured spreadsheets, following a predefined coding procedure
