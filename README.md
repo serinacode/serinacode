@@ -16,7 +16,7 @@ Individual course project · JavaScript · [Live demo](https://serinacode.github
 
 ### 2. [Occipital Alpha Power in Resting-State EEG](https://github.com/serinacode/brain-data-analysis): basic analysis of real EEG
 
-Individual project · Python, MNE, FOOOF
+Exploratory analysis · Python, MNE, FOOOF
 
 - Compares eyes-closed and eyes-open rest in public MPI-LEMON recordings using 4-second epochs, Welch spectra, band power and spectral modeling
 - Alpha power was 5.79 ± 2.00 dB higher with eyes closed (mean ± SD, five participants)
@@ -62,7 +62,7 @@ A scenario-based survey study conducted with two co-authors.
 - **Study design:** led topic selection, research design, hypothesis development and questionnaire design
 - **Theoretical background:** led the literature-based background section
 - **Data collection:** personally recruited survey respondents and collected responses
-- **Main statistical analysis:** data preparation, reliability and factor analysis, correlation, hierarchical regression and bootstrap mediation analysis
+- **Main statistical analysis:** data preparation, reliability analysis, PCA with varimax rotation, correlation, hierarchical regression and bootstrap mediation analysis
 - **Manuscript:** led revisions
 
 **Team contribution.** My co-authors contributed to the questionnaire and manuscript, and a teammate ran a separate correlation and regression analysis.
