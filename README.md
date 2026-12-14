@@ -2,25 +2,28 @@
 
 Undergraduate student in Convergence Security at Hansei University, South Korea. I have applied to transfer to Computer Engineering (decision pending) and am preparing for graduate study in brain engineering.
 
-**Research interests:** brain-computer interfaces, neural decoding, EEG signal analysis, human-computer interaction
+My interest began with psychology and moved to how the brain works. I now want to decode human intention and state from neural signals, for use in medicine, rehabilitation and the control of external devices.
+
+**Research interests:** brain-computer interfaces, neural decoding, EEG signal analysis, adaptation to individual differences, reliable human-computer interaction
 
 ## Selected projects
 
-### 1. [NeuroCursor](https://github.com/serinacode/neuro-cursor): simulated neural decoding for cursor control
+### 1. [NeuroCursor EEG](https://github.com/serinacode/neurocursor-eeg): motor imagery decoding and confidence-aware message choice
+
+Individual project · Python, MNE, scikit-learn, PyTorch · Recorded public EEG from 95 healthy volunteers, offline
+
+- Compared CSP+LDA, FBCSP, a tangent-space classifier and EEGNet on people not seen in training; no model was clearly better (balanced accuracy 62.1–63.0%)
+- Aligning each person's signals without labels raised balanced accuracy on new people from **62.1% to 67.6%**
+- Calibrated the decoder's probabilities and built a replay prototype that holds uncertain choices and asks for confirmation. Wrong messages fell from 65% to 12%, at the cost of fewer correct messages (35% to 27%) and more time (25 to 71 s)
+- Eye movement could not be excluded, and nothing was tested in real time or with patients
+
+### 2. [NeuroCursor](https://github.com/serinacode/neuro-cursor): simulated neural decoding for cursor control
 
 Individual course project · JavaScript · [Live demo](https://serinacode.github.io/neuro-cursor/)
 
 - Browser-based BCI simulator with cosine-tuned neurons, Poisson spiking and a ridge-regression velocity decoder
 - Mean correlation of r = 0.935 between simulated and decoded velocity with 32 simulated electrodes (200 repetitions, no pointer correction)
 - Uses simulated spikes only, with no real neural recordings
-
-### 2. [Occipital Alpha Power in Resting-State EEG](https://github.com/serinacode/brain-data-analysis): basic analysis of real EEG
-
-Exploratory analysis · Python, MNE, FOOOF
-
-- Compares eyes-closed and eyes-open rest in public MPI-LEMON recordings using 4-second epochs, Welch spectra, band power and spectral modeling
-- Alpha power was 5.79 ± 2.00 dB higher with eyes closed (mean ± SD, five participants)
-- Exploratory and descriptive only, with no statistical generalization or clinical interpretation
 
 ### 3. [Webcam-based online exam monitoring](https://github.com/stud-limjiwon/perfume): eye-movement metrics
 
@@ -47,9 +50,9 @@ The neuron shapes come from real anatomical data. The activity shown is illustra
 
 ## Research Experience
 
-### EEG research
+### Supervised EEG research
 
-In progress. Details are not public.
+In progress and unpublished, supervised by a faculty member. Details are not public.
 
 ### Student research paper: insider technology leakage
 
@@ -76,6 +79,10 @@ A scenario-based survey study conducted with two co-authors.
 
 The topic, data, procedures and results are confidential.
 
+## Other repository
+
+- [brain-data-analysis](https://github.com/serinacode/brain-data-analysis): a small exploratory analysis of public EEG with MNE-Python. It is not an independent research study
+
 ## Tools
 
-Python (MNE, NumPy, pandas, statsmodels), JavaScript, Git. I used AI tools to assist with coding and data analysis in my projects and the student paper. The repositories I own describe their role.
+Python (MNE, NumPy, pandas, SciPy, statsmodels, scikit-learn, PyTorch), JavaScript, Git. I used AI tools to assist with coding and data analysis in my projects and the student paper. The repositories I own describe their role.
