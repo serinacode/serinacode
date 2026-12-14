@@ -58,7 +58,7 @@ In progress and unpublished, supervised by a faculty member. Details are not pub
 
 June–September 2026 · Second of three student authors · Submitted to an industrial security paper competition (not a journal publication)
 
-A scenario-based survey study conducted with two co-authors.
+A scenario-based quantitative study using a structured questionnaire, conducted with two co-authors.
 
 **My contribution**
 
@@ -66,7 +66,7 @@ A scenario-based survey study conducted with two co-authors.
 - **Theoretical background:** led the literature-based background section
 - **Data collection:** personally recruited 120 survey respondents, distributed questionnaires and collected responses
 - **Main statistical analysis:** data preparation, reliability analysis, PCA with varimax rotation, correlation, hierarchical regression and bootstrap mediation analysis
-- **Manuscript:** Led manuscript revisions
+- **Manuscript:** led manuscript revisions
 
 **Team contribution.** My co-authors contributed to the questionnaire and manuscript, and a teammate ran a separate correlation and regression analysis.
 
