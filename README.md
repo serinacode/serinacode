@@ -1,6 +1,6 @@
 # Yoonji Lee
 
-Undergraduate student in Convergence Security at Hansei University, South Korea. I have applied to transfer to Computer Engineering (decision pending) and am preparing for graduate study in brain engineering.
+Undergraduate student in Convergence Security at Hansei University, South Korea. I have applied to transfer to Computer Engineering (decision pending) and am interested in graduate study in brain engineering.
 
 My interest began with psychology and moved to how the brain works. I now want to decode human intention and state from neural signals, for use in medicine, rehabilitation and the control of external devices.
 
@@ -54,7 +54,7 @@ The neuron shapes come from real anatomical data. The activity shown is illustra
 
 In progress and unpublished, supervised by a faculty member. Details are not public.
 
-### Student research paper: The Mediating Effect of Security Nudges on Insider Technology Leakage
+### Student research paper: insider technology leakage
 
 June–September 2026 · Second of three student authors · Submitted to an industrial security paper competition (not a journal publication)
 
@@ -64,11 +64,11 @@ A scenario-based quantitative study using a structured questionnaire, conducted 
 
 - **Study design:** led topic selection, research design, hypothesis development and questionnaire design
 - **Theoretical background:** led the literature-based background section
-- **Data collection:** collaborated with co-authors to distribute questionnaires, recruit 120 respondents and collect survey responses
-- **Statistical analysis:** independently conducted data preparation, reliability analysis, PCA with varimax rotation, correlation analysis, hierarchical regression and bootstrap mediation analysis
+- **Data collection:** recruited survey respondents and collected responses together with co-authors
+- **Main statistical analysis:** data preparation, reliability analysis, PCA with varimax rotation, correlation, hierarchical regression and bootstrap mediation analysis
 - **Manuscript:** led manuscript revisions
 
-**Team contribution.** My co-authors contributed to the literature review, questionnaire development, questionnaire distribution and participant recruitment.
+**Team contribution.** My co-authors contributed to the literature review, questionnaire and participant recruitment, and a teammate ran a separate correlation and regression analysis.
 
 **Tools.** Python (pandas, SciPy, statsmodels, factor_analyzer)
 
@@ -76,7 +76,7 @@ The full manuscript is not publicly available, as this is an unpublished collabo
 
 ### Faculty-Led Research Experience
 
-- Reviewed and classified a total of 6,175 research records in structured spreadsheets, following a predefined coding procedure
+- Reviewed and classified research records in structured spreadsheets, following a predefined coding procedure
 - Documented the rationale for individual classification decisions
 - Reviewed and revised coded records to improve consistency
 
