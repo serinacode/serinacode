@@ -54,7 +54,7 @@ The neuron shapes come from real anatomical data. The activity shown is illustra
 
 In progress and unpublished, supervised by a faculty member. Details are not public.
 
-### Student research paper: insider technology leakage
+### Student research paper: The Mediating Effect of Security Nudges on Insider Technology Leakage
 
 June–September 2026 · Second of three student authors · Submitted to an industrial security paper competition (not a journal publication)
 
@@ -64,9 +64,9 @@ A scenario-based survey study conducted with two co-authors.
 
 - **Study design:** led topic selection, research design, hypothesis development and questionnaire design
 - **Theoretical background:** led the literature-based background section
-- **Data collection:** personally recruited survey respondents and collected responses
+- **Data collection:** personally recruited 120 survey respondents, distributed questionnaires and collected responses
 - **Main statistical analysis:** data preparation, reliability analysis, PCA with varimax rotation, correlation, hierarchical regression and bootstrap mediation analysis
-- **Manuscript:** led revisions
+- **Manuscript:** Led manuscript revisions
 
 **Team contribution.** My co-authors contributed to the questionnaire and manuscript, and a teammate ran a separate correlation and regression analysis.
 
@@ -74,10 +74,11 @@ A scenario-based survey study conducted with two co-authors.
 
 ### Faculty-Led Research Experience
 
-- Reviewed and classified collected research data in structured spreadsheets, following a predefined coding procedure
-- Recorded written reasons for coding decisions and revised coded records
+- Reviewed and classified a total of 6,175 research records in structured spreadsheets, following a predefined coding procedure
+- Documented the rationale for individual classification decisions
+- Reviewed and revised coded records to improve consistency
 
-The topic, data, procedures and results are confidential.
+The research topic, data, detailed procedures and results are confidential.
 
 ## Other repository
 
