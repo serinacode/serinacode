@@ -1,53 +1,56 @@
-# 이윤지 | Yoonji Lee
+# Yoonji Lee
 
-한세대학교 융합보안전공 학부생입니다.
-컴퓨터 공학 전공으로 전과할 예정이며
-뇌공학 대학원 진학을 목표로 EEG 신호 분석과
-뇌-컴퓨터 인터페이스(BCI)를 공부하고 있습니다.
+Undergraduate student in Convergence Security at Hansei University, South Korea. I have applied to transfer to Computer Engineering (decision pending) and am preparing for graduate study in brain engineering.
 
-이 공간에는 연구 과정, 프로젝트에서 직접 수행한 작업,
-논문을 읽으며 배운 내용과 분석 실습을 기록합니다.
+**Research interests:** brain-computer interfaces, neural decoding, EEG signal analysis, human-computer interaction
 
-## 현재 진행 중인 연구와 학습
+## Selected projects
 
-- EEG와 행동·심리 특성의 관계를 범죄학적 관점에서 탐구하는 논문 준비
-- 관련 선행연구 검토 및 연구 설계 구체화
-- 뇌공학·EEG 관련 논문 읽기 및 학습 기록
-- Python, 데이터 분석 및 인공지능 학습
+### 1. [NeuroCursor](https://github.com/serinacode/neuro-cursor): simulated neural decoding for cursor control
 
-## 연구 및 프로젝트 경험
+Individual course project · JavaScript · [Live demo](https://serinacode.github.io/neuro-cursor/)
 
-### 산업안보 논문경진대회
-- 연구 주제 선정 및 질문지법을 활용한 전체 연구 설계
-- 서론 및 행동경제학 관련 이론적 배경 작성
-- 연구 가설 설정 및 통계 분석을 통한 가설 검증
-- 설문 데이터 분석 전 과정 단독 수행
-  - KMO·Bartlett 검정 및 탐색적 요인분석(EFA)을 통한 타당도 검토
-  - Cronbach’s α를 통한 신뢰도 검토
-  - 상관분석, 다중공선성 검토 및 위계적 회귀분석 수행
-  - HC3 강건 표준오차를 적용한 추론
-  - PROCESS Model 4 및 부트스트랩 10,000회를 활용한 매개효과 검증
-- 분석 결과 해석과 전체 원고 수정
+- Browser-based BCI simulator with cosine-tuned neurons, Poisson spiking and a ridge-regression velocity decoder
+- Mean correlation of r = 0.935 between simulated and decoded velocity with 32 simulated electrodes (200 repetitions, no pointer correction)
+- Uses simulated spikes only, with no real neural recordings
 
-### HatchMind | 블록체인 해커톤
-- FlyWire 초파리 뇌 연결망 데이터를 활용한 캐릭터 진화 시스템 기획에 참여
-- 신경회로의 학습·보상 개념을 프로젝트에 연결하고 설명 자료 작성
-- Three.js와 SWC 형식의 뉴런 데이터를 활용한 3차원 뇌 시각화 구현
-- 전체 뇌에서 학습·보상 관련 회로로 이어지는 단계별 시연 구성
-- 색상 강조와 카메라 전환을 활용한 시연 영상 제작
-- 기획서의 뇌공학 관련 설명 작성 및 최종 문서 검수
-- 팀 프로젝트는 블록체인을 활용한 진화·보상 기록 관리를 포함하며,
-  본인은 뇌공학 설명과 시각화 작업을 중심으로 담당
-- 팀 프로젝트 포크 저장소: [Abraxas](https://github.com/serinacode/Abraxas)
+### 2. [Occipital Alpha Power in Resting-State EEG](https://github.com/serinacode/brain-data-analysis): basic analysis of real EEG
 
-### 교수 연구 참여 | 온라인 아동·청소년 보호 관련 데이터 분석
-- 학부생 연구원으로 교수 주도 연구에 참여
-- 수집된 데이터 6,175건의 내용 분석 및 분류 작업 수행
-- 연구자료 및 세부 결과는 비공개
+Individual project · Python, MNE, FOOOF
 
-## 기록할 내용
+- Compares eyes-closed and eyes-open rest in public MPI-LEMON recordings using 4-second epochs, Welch spectra, band power and spectral modeling
+- Alpha power was 5.79 ± 2.00 dB higher with eyes closed (mean ± SD, five participants)
+- Exploratory and descriptive only, with no statistical generalization or clinical interpretation
 
-- Research Notes: 연구 질문, 분석 과정과 판단
-- Paper Reviews: 읽은 논문의 핵심 내용과 질문
-- Projects: 프로젝트 결과물과 본인 기여
-- Study Notes: Python·데이터 분석·AI 학습 기록
+### 3. [Webcam-based online exam monitoring](https://github.com/stud-limjiwon/perfume): eye-movement metrics
+
+Three-person team project · Python · Repository owned by a teammate
+
+**My contribution:** auxiliary eye-movement analysis modules, developed with AI coding assistance
+
+- [`oculomotor.py`](https://github.com/stud-limjiwon/perfume/blob/main/src/oculomotor.py): blink detection, Kalman gaze smoothing, fixation and saccade detection, head-pose estimation and a two-state HMM
+- [`neuro_metrics.py`](https://github.com/stud-limjiwon/perfume/blob/main/src/neuro_metrics.py): ridge-based gaze mapping, gaze entropy and PERCLOS
+- Unit tests and documentation of the methods and their limitations
+
+A teammate revised and integrated these modules in [commit `c4fac4d`](https://github.com/stud-limjiwon/perfume/commit/c4fac4d), which credits me as co-author. In the web service, the metrics are reference information for supervisors. The HMM and gaze mapping are not used in its decisions. Teammates developed the core monitoring system.
+
+### 4. [HatchMind](https://github.com/jinha381/Abraxas): neuron visualization for a hackathon project
+
+Team project · Three.js · Repository owned by a teammate
+
+**My contribution:** neuroscience explanation and visualization only ([materials](https://github.com/jinha381/Abraxas/tree/main/docs/neurovision))
+
+- Rendered fruit-fly neuron morphology from FlyWire SWC files in 3D and produced a short demonstration video
+- Wrote explanatory material on the olfactory learning circuit
+
+The neuron shapes come from real anatomical data. The activity shown is illustrative, not recorded. Teammates developed the smart contracts and the game.
+
+## Research experience
+
+- **EEG research:** in progress. Details are not public.
+- **Survey study on insider technology leakage (2026):** co-authored student paper submitted to an industrial security paper competition. I led the study design and was responsible for the survey data analysis (N = 106), including reliability analysis, hierarchical regression and bootstrap mediation analysis in Python.
+- **Content analysis for a faculty-led study:** classified collected data for research on online child and youth protection. Materials and results are confidential.
+
+## Tools
+
+Python (MNE, NumPy, pandas, statsmodels), JavaScript, Git. I use AI coding tools in my projects and describe their role in the repositories I own.
