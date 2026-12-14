@@ -64,11 +64,11 @@ A scenario-based quantitative study using a structured questionnaire, conducted 
 
 - **Study design:** led topic selection, research design, hypothesis development and questionnaire design
 - **Theoretical background:** led the literature-based background section
-- **Data collection:** personally recruited 120 survey respondents, distributed questionnaires and collected responses
-- **Main statistical analysis:** data preparation, reliability analysis, PCA with varimax rotation, correlation, hierarchical regression and bootstrap mediation analysis
+- **Data collection:** collaborated with co-authors to distribute questionnaires, recruit 120 respondents and collect survey responses
+- **Statistical analysis:** independently conducted data preparation, reliability analysis, PCA with varimax rotation, correlation analysis, hierarchical regression and bootstrap mediation analysis
 - **Manuscript:** led manuscript revisions
 
-**Team contribution.** My co-authors contributed to the questionnaire and manuscript, and a teammate ran a separate correlation and regression analysis.
+**Team contribution.** My co-authors contributed to the literature review, questionnaire development, questionnaire distribution and participant recruitment.
 
 **Tools.** Python (pandas, SciPy, statsmodels, factor_analyzer)
 
