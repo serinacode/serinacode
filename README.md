@@ -26,7 +26,7 @@ Individual project · Python, MNE, FOOOF
 
 Three-person team project · Python · Repository owned by a teammate
 
-**My contribution:** auxiliary eye-movement analysis modules, developed with AI coding assistance
+**My contribution:** auxiliary eye-movement analysis modules
 
 - [`oculomotor.py`](https://github.com/stud-limjiwon/perfume/blob/main/src/oculomotor.py): blink detection, Kalman gaze smoothing, fixation and saccade detection, head-pose estimation and a two-state HMM
 - [`neuro_metrics.py`](https://github.com/stud-limjiwon/perfume/blob/main/src/neuro_metrics.py): ridge-based gaze mapping, gaze entropy and PERCLOS
@@ -45,12 +45,37 @@ Team project · Three.js · Repository owned by a teammate
 
 The neuron shapes come from real anatomical data. The activity shown is illustrative, not recorded. Teammates developed the smart contracts and the game.
 
-## Research experience
+## Research Experience
 
-- **EEG research:** in progress. Details are not public.
-- **Survey study on insider technology leakage (2026):** co-authored student paper submitted to an industrial security paper competition. I led the study design and was responsible for the survey data analysis (N = 106), including reliability analysis, hierarchical regression and bootstrap mediation analysis in Python.
-- **Content analysis for a faculty-led study:** classified collected data for research on online child and youth protection. Materials and results are confidential.
+### EEG research
+
+In progress. Details are not public.
+
+### Student research paper: insider technology leakage
+
+June–September 2026 · Second of three student authors · Submitted to an industrial security paper competition (not a journal publication)
+
+A scenario-based survey study conducted with two co-authors.
+
+**My contribution**
+
+- **Study design:** led topic selection, research design, hypothesis development and questionnaire design
+- **Theoretical background:** led the literature-based background section
+- **Data collection:** personally recruited survey respondents and collected responses
+- **Main statistical analysis:** data preparation, reliability and factor analysis, correlation, hierarchical regression and bootstrap mediation analysis
+- **Manuscript:** led revisions
+
+**Team contribution.** My co-authors contributed to the questionnaire and manuscript, and a teammate ran a separate correlation and regression analysis.
+
+**Tools.** Python (pandas, SciPy, statsmodels, factor_analyzer)
+
+### Faculty-Led Research Experience
+
+- Reviewed and classified collected research data in structured spreadsheets, following a predefined coding procedure
+- Recorded written reasons for coding decisions and revised coded records
+
+The topic, data, procedures and results are confidential.
 
 ## Tools
 
-Python (MNE, NumPy, pandas, statsmodels), JavaScript, Git. I use AI coding tools in my projects and describe their role in the repositories I own.
+Python (MNE, NumPy, pandas, statsmodels), JavaScript, Git. I used AI tools to assist with coding and data analysis in my projects and the student paper. The repositories I own describe their role.
